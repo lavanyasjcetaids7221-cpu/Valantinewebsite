@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Valentine’s Day ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 24px;
+      border-radius: 20px;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 28px;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    .btn {
+      margin-top: 16px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 999px;
+      background: #fff;
+      color: #ff5a7a;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .hidden {
+      display: none;
+      margin-top: 16px;
+      animation: fadeIn 0.6s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .heart {
+      font-size: 32px;
+      animation: beat 1s infinite;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine’s Day, <span id="name">My Love</span></h1>
+    <p>
+      Distance irundhaalum,  
+      en heart un kitta thaan da 💕  
+      Indha small website-la en big love irukku.
+    </p>
+
+    <button class="btn" onclick="showSurprise()">Click for Surprise 😘</button>
+
+    <div id="surprise" class="hidden">
+      <p>
+        Nee en life-la vandhadhukku apram,  
+        ellam konjam azhaga irukku.  
+        Miss you everyday. Love you always ❤️
+      </p>
+      <p>
+        – Un <b>Favourite Person</b>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // Change name here
+    document.getElementById("name").innerText = "SAMSON";
+
+    function showSurprise() {
+      document.getElementById("surprise").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
